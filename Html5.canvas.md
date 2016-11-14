@@ -1,7 +1,7 @@
 # HTML5 Canvas javascript Lib.
 This javascript library will provide you a glimpse of JavaScript OOP concept. You start by extending Canvas Ojbect.
 ```
-var domElem='#output' || document.querySelector('#output canvas') || document.body
+var domElem='#output' || document.querySelector('#output canvas') || document.body;
 var canvas=new Canvas(domElem);
 ```
 In this point you've a canvas reference in browser, where you can perform:
